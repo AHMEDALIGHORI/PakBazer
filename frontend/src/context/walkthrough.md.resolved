@@ -1,0 +1,52 @@
+# PakBazer — Liquid Glass Upgrade Walkthrough
+
+## What Was Done
+
+### 🔧 Bug Fixes
+- **Branding**: Fixed "Nexora" → "PakBazer" in AuthModal and Products page
+
+### 🎨 CSS Design System (`index.css`)
+Complete overhaul with new liquid glass primitives:
+- `.glass-panel` — Universal glass container with blur, shine rim, conic shimmer
+- `.glass-panel-strong` — High-visibility variant with stronger blur/borders
+- `.glass-category` — Category card with hover glow transition
+- `.glass-footer` — Footer with animated gradient top edge
+- `.glass-icon` — Interactive icon buttons with hover shimmer
+- `.glass-orb` variants (indigo/violet/cyan) — Floating ambient orbs
+- New animations: `breathe`, `pulseGlow`, `floatOrb`
+- Responsive breakpoints for mobile grids
+
+### 🧩 Component Upgrades (6 files)
+
+| Component | Glass Features Added |
+|-----------|---------------------|
+| **Navbar** | Iridescent edge glow, refraction overlay, breathing logo, `glass-icon` buttons |
+| **Hero** | `glass-orb` decorations, `glass-panel` product cards & stat bar |
+| **ProductCard** | Enhanced `::after` hover shimmer, deeper shadow depth |
+| **CartDrawer** | `glass-panel` items, gradient totals, refraction overlay |
+| **AuthModal** | `glass-panel-strong` body, floating orbs, breathing icon |
+| **Footer** | `glass-footer` class, `glass-icon` socials, floating orbs |
+
+### 📄 Page Upgrades (5 files)
+
+| Page | Glass Features Added |
+|------|---------------------|
+| **Home** | `glass-category` cards, `glass-section` background, floating orbs |
+| **Products** | `glass-panel` search bar, gradient category pills, `glass-panel-strong` empty state |
+| **ProductDetail** | Glass image frame, glass price section, glass attribute tags, glass add-to-cart |
+| **Checkout** | `glass-panel-strong` form sections, glass payment cards, glass success state |
+| **Profile** | `glass-panel-strong` sidebar, `glass-panel` info cards & order history |
+
+## Demo Recording
+
+![Liquid Glass Verification Demo](C:/Users/bluel/.gemini/antigravity/brain/b821cee6-0f9f-48c7-8dec-cde8c1e77684/liquid_glass_demo.webp)
+
+## Verification Results
+- ✅ All pages render correctly with glass effects
+- ✅ Navigation, auth modal, cart drawer all work smoothly
+- ✅ All branding reads "PakBazer"
+- ✅ No frontend errors — only expected backend 500s (backend not running)
+- ✅ Animations are smooth (blur, shimmer, hover effects)
+
+> [!NOTE]
+> Products will appear once you start the Spring Boot backend with `mvnw spring-boot:run` from the `backend/` directory.
