@@ -76,3 +76,14 @@ As an **OOP Lab Project**, this application heavily relies on core Object-Orient
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=100&section=footer" />
 </div>
+
+
+## Suggested GitHub Topics
+
+~~~text
+html css javascript responsive-design frontend java ecommerce storefront
+~~~
+
+## License
+
+This project is available under the MIT License. See [LICENSE](LICENSE).
